@@ -31193,7 +31193,28 @@
       "transliteration": "Zhuh voodrè un biyèt, sil voo plè",
       "category": "Travel",
       "generated_at": "2026-11-28T16:09:07.391680"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "french": "Salut, ça va aujourd’hui ?",
+      "transliteration": "Sa-lut, ça va au-jour-d’hui?",
+      "category": "Work",
+      "generated_at": "2026-11-28T19:59:18.263156"
+    },
+    {
+      "english": "I’m really tired, I can’t anymore.",
+      "french": "Je suis crevé, j’en peux plus.",
+      "transliteration": "Je suis cre-vé, j’en peux plus",
+      "category": "Work",
+      "generated_at": "2026-11-28T19:59:18.263168"
+    },
+    {
+      "english": "Wait for me, please.",
+      "french": "Attends-moi, s’il te plaît.",
+      "transliteration": "At-tends-moi, s’il te plaît",
+      "category": "Work",
+      "generated_at": "2026-11-28T19:59:18.263170"
     }
   ],
-  "last_updated": "2026-11-28T16:09:07.391682"
+  "last_updated": "2026-11-28T19:59:18.263172"
 }
