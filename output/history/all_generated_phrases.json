@@ -31235,7 +31235,28 @@
       "transliteration": "Je feiz une poze, e sa se poze.",
       "category": "Hope",
       "generated_at": "2026-11-29T00:41:21.166219"
+    },
+    {
+      "english": "Where is the fitting room, please?",
+      "french": "Où sont les cabines d'essayage, s'il vous plaît ?",
+      "transliteration": "Ou sont les cabines d’essa-yage, sil vou plait?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T16:13:32.331501"
+    },
+    {
+      "english": "Do you have this in my size?",
+      "french": "Vous l'avez dans ma taille ?",
+      "transliteration": "Vou zavez dan ma taille?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T16:13:32.331517"
+    },
+    {
+      "english": "How much does this cost?",
+      "french": "Ça coûte combien ?",
+      "transliteration": "Sa koute combien?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T16:13:32.331519"
     }
   ],
-  "last_updated": "2026-11-29T00:41:21.166222"
+  "last_updated": "2026-11-29T16:13:32.331520"
 }
