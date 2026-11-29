@@ -31256,7 +31256,28 @@
       "transliteration": "Sa koute combien?",
       "category": "Shopping",
       "generated_at": "2026-11-29T16:13:32.331519"
+    },
+    {
+      "english": "I'm running late, sorry.",
+      "french": "Je suis en retard, désolé.",
+      "transliteration": "Ju suh(z) en reh-tay, deh-soh-lay",
+      "category": "Time",
+      "generated_at": "2026-11-29T20:29:11.322188"
+    },
+    {
+      "english": "Hang on a second, please.",
+      "french": "Attends, une seconde, s'il te plaît.",
+      "transliteration": "A-tong, une seg-ond, sil tuh pleh",
+      "category": "Time",
+      "generated_at": "2026-11-29T20:29:11.322201"
+    },
+    {
+      "english": "See you later, bye!",
+      "french": "À tout à l'heure, salut !",
+      "transliteration": "A tout a l'eur, sa-lu",
+      "category": "Time",
+      "generated_at": "2026-11-29T20:29:11.322203"
     }
   ],
-  "last_updated": "2026-11-29T16:13:32.331520"
+  "last_updated": "2026-11-29T20:29:11.322205"
 }
