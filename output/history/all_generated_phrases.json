@@ -31214,7 +31214,28 @@
       "transliteration": "At-tends-moi, s’il te plaît",
       "category": "Work",
       "generated_at": "2026-11-28T19:59:18.263170"
+    },
+    {
+      "english": "Hope will guide me, bit by bit.",
+      "french": "L’espoir me guide, petit à petit.",
+      "transliteration": "Lespoir me gid, pe-tit pe-tit.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T00:41:21.166203"
+    },
+    {
+      "english": "I can be okay, even now.",
+      "french": "Je peux aller bien, même là.",
+      "transliteration": "Je pe oksi aller bien, meme la.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T00:41:21.166217"
+    },
+    {
+      "english": "I pause, and my mind settles.",
+      "french": "Je fais une pause, et ça se pose.",
+      "transliteration": "Je feiz une poze, e sa se poze.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T00:41:21.166219"
     }
   ],
-  "last_updated": "2026-11-28T19:59:18.263172"
+  "last_updated": "2026-11-29T00:41:21.166222"
 }
