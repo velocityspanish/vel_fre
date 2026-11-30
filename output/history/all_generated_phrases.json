@@ -31277,7 +31277,28 @@
       "transliteration": "A tout a l'eur, sa-lu",
       "category": "Time",
       "generated_at": "2026-11-29T20:29:11.322203"
+    },
+    {
+      "english": "I wake up slowly, then I stretch.",
+      "french": "Je me réveille doucement, puis je m’étire.",
+      "transliteration": "Je me ray-veil doo-se-man, pui je met-eer",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T01:23:56.633942"
+    },
+    {
+      "english": "I wash my face, it feels great.",
+      "french": "Je me lave le visage, ça fait du bien.",
+      "transliteration": "Je me lave leh vi-zazh, sa fai doo byen",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T01:23:56.633957"
+    },
+    {
+      "english": "I brush my teeth, quickly.",
+      "french": "Je me brosse les dents, vite fait.",
+      "transliteration": "Je me bross les dan, vite fai",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T01:23:56.633959"
     }
   ],
-  "last_updated": "2026-11-29T20:29:11.322205"
+  "last_updated": "2026-11-30T01:23:56.633960"
 }
