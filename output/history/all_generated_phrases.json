@@ -31340,7 +31340,28 @@
       "transliteration": "Tu lè kon-struis, eta-p par eta-p",
       "category": "Growth",
       "generated_at": "2026-12-01T01:57:21.875072"
+    },
+    {
+      "english": "I’m so happy right now.",
+      "french": "Je suis trop content, là.",
+      "transliteration": "Je suis trop con-tent, là.",
+      "category": "Emotions",
+      "generated_at": "2026-12-01T08:59:45.757144"
+    },
+    {
+      "english": "I feel a bit nervous.",
+      "french": "Je suis un peu stressé.",
+      "transliteration": "Je suis un peu stres-sé.",
+      "category": "Emotions",
+      "generated_at": "2026-12-01T08:59:45.757157"
+    },
+    {
+      "english": "I’m not sure, honestly.",
+      "french": "Honnêtement, je suis pas sûr.",
+      "transliteration": "Hon-nê-te-ment, je suis pas sûr.",
+      "category": "Emotions",
+      "generated_at": "2026-12-01T08:59:45.757159"
     }
   ],
-  "last_updated": "2026-12-01T01:57:21.875073"
+  "last_updated": "2026-12-01T08:59:45.757161"
 }
