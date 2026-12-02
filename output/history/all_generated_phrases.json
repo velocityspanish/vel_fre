@@ -31382,7 +31382,28 @@
       "transliteration": "Tu peux m’aider, s’il te plaît?",
       "category": "School",
       "generated_at": "2026-12-02T04:22:50.202894"
+    },
+    {
+      "english": "Please, take your time, no rush.",
+      "french": "S’il te plaît, prends ton temps, sans te presser.",
+      "transliteration": "Sil te ple, pran ton tan, san te presé",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T10:49:24.145171"
+    },
+    {
+      "english": "That’s okay, I hear you.",
+      "french": "C’est bon, je t’ai entendu.",
+      "transliteration": "Sé bon, jé t’ai antan-dyu",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T10:49:24.145183"
+    },
+    {
+      "english": "I’m here for you, really.",
+      "french": "Je suis là pour toi, vraiment.",
+      "transliteration": "Je suis là pour toi, vréman",
+      "category": "Kindness",
+      "generated_at": "2026-12-02T10:49:24.145184"
     }
   ],
-  "last_updated": "2026-12-02T04:22:50.202895"
+  "last_updated": "2026-12-02T10:49:24.145186"
 }
