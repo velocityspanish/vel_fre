@@ -31361,7 +31361,28 @@
       "transliteration": "Hon-nê-te-ment, je suis pas sûr.",
       "category": "Emotions",
       "generated_at": "2026-12-01T08:59:45.757159"
+    },
+    {
+      "english": "Hi, is class starting now?",
+      "french": "Salut, le cours commence maintenant ?",
+      "transliteration": "Salout, le cours commence maintenant?",
+      "category": "School",
+      "generated_at": "2026-12-02T04:22:50.202878"
+    },
+    {
+      "english": "I don't understand this exercise.",
+      "french": "Je ne comprends pas cet exercice.",
+      "transliteration": "Je ne comprends pas set exercice.",
+      "category": "School",
+      "generated_at": "2026-12-02T04:22:50.202892"
+    },
+    {
+      "english": "Can you help me, please?",
+      "french": "Tu peux m'aider, s'il te plaît ?",
+      "transliteration": "Tu peux m’aider, s’il te plaît?",
+      "category": "School",
+      "generated_at": "2026-12-02T04:22:50.202894"
     }
   ],
-  "last_updated": "2026-12-01T08:59:45.757161"
+  "last_updated": "2026-12-02T04:22:50.202895"
 }
