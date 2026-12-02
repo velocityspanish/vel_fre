@@ -31403,7 +31403,28 @@
       "transliteration": "Je suis là pour toi, vréman",
       "category": "Kindness",
       "generated_at": "2026-12-02T10:49:24.145184"
+    },
+    {
+      "english": "Hi! How’s it going?",
+      "french": "Salut, ça va ?",
+      "transliteration": "Salut, sa va?",
+      "category": "Greetings",
+      "generated_at": "2026-12-02T16:11:39.309638"
+    },
+    {
+      "english": "Hey, what’s new with you?",
+      "french": "Salut, tu as du neuf ?",
+      "transliteration": "Salut, tu as du neuf?",
+      "category": "Greetings",
+      "generated_at": "2026-12-02T16:11:39.309655"
+    },
+    {
+      "english": "Good morning, see you later!",
+      "french": "Bonjour, à tout à l’heure !",
+      "transliteration": "Bon-jour, a tout a l’heure!",
+      "category": "Greetings",
+      "generated_at": "2026-12-02T16:11:39.309656"
     }
   ],
-  "last_updated": "2026-12-02T10:49:24.145186"
+  "last_updated": "2026-12-02T16:11:39.309657"
 }
