@@ -31445,7 +31445,28 @@
       "transliteration": "Gar-de un plan sim-ple, jus-te pour au-jour-d’hui",
       "category": "Inspiration",
       "generated_at": "2026-12-03T09:00:13.234640"
+    },
+    {
+      "english": "Hi, I’d like a table for two.",
+      "french": "Bonjour, je voudrais une table pour deux.",
+      "transliteration": "Bon-jour, je vou-drais une tab-le pour deu",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T15:04:24.325328"
+    },
+    {
+      "english": "Two coffees, please, and no sugar.",
+      "french": "Deux cafés, s’il vous plaît, sans sucre.",
+      "transliteration": "Deu ca-fés, s’il vou-plait, sans su-cre",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T15:04:24.325342"
+    },
+    {
+      "english": "Can we see the menu, please?",
+      "french": "On peut voir la carte, s’il vous plaît ?",
+      "transliteration": "On peut voi-r la kar-te, s’il vou-plait?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T15:04:24.325344"
     }
   ],
-  "last_updated": "2026-12-03T09:00:13.234641"
+  "last_updated": "2026-12-03T15:04:24.325346"
 }
