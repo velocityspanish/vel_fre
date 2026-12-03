@@ -31466,7 +31466,28 @@
       "transliteration": "On peut voi-r la kar-te, s’il vou-plait?",
       "category": "Restaurant",
       "generated_at": "2026-12-03T15:04:24.325344"
+    },
+    {
+      "english": "Just breathe, and keep moving.",
+      "french": "Respire un coup, et continue.",
+      "transliteration": "Res-pi-re un coup, e kon-ti-nue",
+      "category": "Patience",
+      "generated_at": "2026-12-03T20:13:38.806046"
+    },
+    {
+      "english": "Take a breath, let it go.",
+      "french": "Fais une pause, lâche prise.",
+      "transliteration": "Fèz un po-z, lach-priz",
+      "category": "Patience",
+      "generated_at": "2026-12-03T20:13:38.806065"
+    },
+    {
+      "english": "Wait, it will settle down.",
+      "french": "Attends, ça va se calmer.",
+      "transliteration": "Tan-ds, sa va se kal-mè",
+      "category": "Patience",
+      "generated_at": "2026-12-03T20:13:38.806067"
     }
   ],
-  "last_updated": "2026-12-03T15:04:24.325346"
+  "last_updated": "2026-12-03T20:13:38.806068"
 }
