@@ -31508,7 +31508,28 @@
       "transliteration": "A-pel-moi kan ta beswǝn de kom-pa-gnie",
       "category": "Friendship",
       "generated_at": "2026-12-04T15:54:10.853829"
+    },
+    {
+      "english": "I can handle this, step by step.",
+      "french": "Je peux gérer ça, étape par étape.",
+      "transliteration": "Je puxe gerer sa, etapa par etapa.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T20:49:03.713388"
+    },
+    {
+      "english": "Slow down, you’re still moving.",
+      "french": "Ralentis, tu avances quand même.",
+      "transliteration": "Raleantis, tu anvais kan mem.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T20:49:03.713399"
+    },
+    {
+      "english": "I’ll speak up, even softly.",
+      "french": "Je vais m’exprimer, même doucement.",
+      "transliteration": "Je vai m-expremé, mem douce’mant.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T20:49:03.713401"
     }
   ],
-  "last_updated": "2026-12-04T15:54:10.853831"
+  "last_updated": "2026-12-04T20:49:03.713403"
 }
