@@ -31550,7 +31550,28 @@
       "transliteration": "Je lèts les er-roe m'ap-prair, dou-c'man.",
       "category": "Creativity",
       "generated_at": "2026-12-05T01:49:23.351753"
+    },
+    {
+      "english": "You look great today, vraiment.",
+      "french": "Tu es super belle aujourd’hui, vraiment.",
+      "transliteration": "Tu es super belle-oh-jouir, vraimant.",
+      "category": "Compliments",
+      "generated_at": "2026-12-05T16:20:38.603654"
+    },
+    {
+      "english": "That sounds awesome, honestly.",
+      "french": "Franchement, ça sonne trop bien.",
+      "transliteration": "Frank-man, ça son trop ban.",
+      "category": "Compliments",
+      "generated_at": "2026-12-05T16:20:38.603668"
+    },
+    {
+      "english": "You did that really well.",
+      "french": "Tu t’en es super bien sorti.",
+      "transliteration": "Tu t’en es super ben sor-tee.",
+      "category": "Compliments",
+      "generated_at": "2026-12-05T16:20:38.603670"
     }
   ],
-  "last_updated": "2026-12-05T01:49:23.351754"
+  "last_updated": "2026-12-05T16:20:38.603672"
 }
