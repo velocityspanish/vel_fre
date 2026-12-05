@@ -31571,7 +31571,28 @@
       "transliteration": "Tu t’en es super ben sor-tee.",
       "category": "Compliments",
       "generated_at": "2026-12-05T16:20:38.603670"
+    },
+    {
+      "english": "Sorry, I didn’t mean to",
+      "french": "Désolé, je ne voulais pas",
+      "transliteration": "De-zay-oh, zhuh nuh-vuh-lay pah",
+      "category": "Apologizing",
+      "generated_at": "2026-12-05T20:26:13.982067"
+    },
+    {
+      "english": "I’m really sorry about that",
+      "french": "Vraiment désolé pour ça",
+      "transliteration": "Vreh-mahn duh-zay-oh pour sah",
+      "category": "Apologizing",
+      "generated_at": "2026-12-05T20:26:13.982085"
+    },
+    {
+      "english": "Sorry, that was my fault",
+      "french": "Désolé, c’était de ma faute",
+      "transliteration": "De-zay-oh, say-tay duh mah fote",
+      "category": "Apologizing",
+      "generated_at": "2026-12-05T20:26:13.982086"
     }
   ],
-  "last_updated": "2026-12-05T16:20:38.603672"
+  "last_updated": "2026-12-05T20:26:13.982088"
 }
