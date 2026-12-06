@@ -31613,7 +31613,28 @@
       "transliteration": "Je te remerCi pour ta paTience, vraIment.",
       "category": "Gratitude",
       "generated_at": "2026-12-06T01:00:23.750288"
+    },
+    {
+      "english": "Where is the bathroom, please?",
+      "french": "Où sont les toilettes, s'il vous plaît ?",
+      "transliteration": "Où son les toi-lèt, s'il vou plé?",
+      "category": "Directions",
+      "generated_at": "2026-12-06T16:21:14.865809"
+    },
+    {
+      "english": "Take the next left, please.",
+      "french": "Tournez à gauche au prochain carrefour, s'il vous plaît.",
+      "transliteration": "Tour-né à gau-che au pro- chain kar-fur, s'il vou plé.",
+      "category": "Directions",
+      "generated_at": "2026-12-06T16:21:14.865821"
+    },
+    {
+      "english": "Go straight for two blocks.",
+      "french": "Allez tout droit, deux rues.",
+      "transliteration": "Alé tou droua, deu rue.",
+      "category": "Directions",
+      "generated_at": "2026-12-06T16:21:14.865823"
     }
   ],
-  "last_updated": "2026-12-06T01:00:23.750290"
+  "last_updated": "2026-12-06T16:21:14.865825"
 }
