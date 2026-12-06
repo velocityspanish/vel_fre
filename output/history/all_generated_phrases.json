@@ -31592,7 +31592,28 @@
       "transliteration": "De-zay-oh, say-tay duh mah fote",
       "category": "Apologizing",
       "generated_at": "2026-12-05T20:26:13.982086"
+    },
+    {
+      "english": "I’m thankful you checked on me, today.",
+      "french": "Je te remercie de m’avoir vérifié aujourd’hui.",
+      "transliteration": "Je te remerCi de ma voIr vériFié aUjourdhui.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T01:00:23.750274"
+    },
+    {
+      "english": "Thanks for listening, you make it easier.",
+      "french": "Merci d’avoir écouté, ça m’aide beaucoup.",
+      "transliteration": "Merci d’avOir écouté, sa m’aide beAUcoup.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T01:00:23.750286"
+    },
+    {
+      "english": "I appreciate your patience, really.",
+      "french": "Je te remercie pour ta patience, vraiment.",
+      "transliteration": "Je te remerCi pour ta paTience, vraIment.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T01:00:23.750288"
     }
   ],
-  "last_updated": "2026-12-05T20:26:13.982088"
+  "last_updated": "2026-12-06T01:00:23.750290"
 }
