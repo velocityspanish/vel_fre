@@ -31634,7 +31634,28 @@
       "transliteration": "Alé tou droua, deu rue.",
       "category": "Directions",
       "generated_at": "2026-12-06T16:21:14.865823"
+    },
+    {
+      "english": "Looks like it's going to rain",
+      "french": "On dirait que ça va pleuvoir",
+      "transliteration": "On dirè que ça va p'lèvwa",
+      "category": "Weather",
+      "generated_at": "2026-12-06T20:28:07.998265"
+    },
+    {
+      "english": "It’s drizzling right now",
+      "french": "Il y a de la bruine en ce moment",
+      "transliteration": "Il ya de la brwin an se moman",
+      "category": "Weather",
+      "generated_at": "2026-12-06T20:28:07.998284"
+    },
+    {
+      "english": "The sky is getting cloudy",
+      "french": "Le ciel se couvre",
+      "transliteration": "Le syèl se koovr",
+      "category": "Weather",
+      "generated_at": "2026-12-06T20:28:07.998286"
     }
   ],
-  "last_updated": "2026-12-06T16:21:14.865825"
+  "last_updated": "2026-12-06T20:28:07.998287"
 }
