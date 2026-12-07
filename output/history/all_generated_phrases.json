@@ -31676,7 +31676,28 @@
       "transliteration": "Ra-lan-tis, rest bien-ve-yan envers twa",
       "category": "Balance",
       "generated_at": "2026-12-07T01:14:17.509856"
+    },
+    {
+      "english": "Not too bad, and you?",
+      "french": "Pas trop mal, et toi ?",
+      "transliteration": "Pas tro mal, é toi?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-07T20:45:39.363454"
+    },
+    {
+      "english": "What’s new with you?",
+      "french": "Il y a du nouveau pour toi ?",
+      "transliteration": "Il y a du nou-veau pour toi?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-07T20:45:39.363466"
+    },
+    {
+      "english": "I’m doing fine, thanks.",
+      "french": "Je vais bien, merci.",
+      "transliteration": "Je vais bien, mer-si.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-07T20:45:39.363467"
     }
   ],
-  "last_updated": "2026-12-07T01:14:17.509858"
+  "last_updated": "2026-12-07T20:45:39.363469"
 }
