@@ -31760,7 +31760,28 @@
       "transliteration": "Approche-toi, je veille sur nous",
       "category": "Love",
       "generated_at": "2026-12-08T19:29:59.715085"
+    },
+    {
+      "english": "I’m hungry, let’s eat something.",
+      "french": "J’ai faim, on mange un truc ?",
+      "transliteration": "Zh’ai faim, on mang un truk?",
+      "category": "Food",
+      "generated_at": "2026-12-08T23:31:30.727423"
+    },
+    {
+      "english": "Do you want to share these fries?",
+      "french": "Tu veux partager ces frites ?",
+      "transliteration": "Tu veu parta-jay sez frites?",
+      "category": "Food",
+      "generated_at": "2026-12-08T23:31:30.727438"
+    },
+    {
+      "english": "I’ll have a croissant, please.",
+      "french": "Je prends un croissant, s’il te plaît.",
+      "transliteration": "Zhuh pran un kʁwasɔn, sil tuh ple?",
+      "category": "Food",
+      "generated_at": "2026-12-08T23:31:30.727440"
     }
   ],
-  "last_updated": "2026-12-08T19:29:59.715087"
+  "last_updated": "2026-12-08T23:31:30.727441"
 }
