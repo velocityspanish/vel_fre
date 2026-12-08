@@ -31739,7 +31739,28 @@
       "transliteration": "Mon cœur è tout sho, o-zhoor-dou-ee.",
       "category": "Happiness",
       "generated_at": "2026-12-08T06:28:25.747870"
+    },
+    {
+      "english": "I’m yours, just the way you are.",
+      "french": "Je suis à toi, comme tu es.",
+      "transliteration": "Je suis a toi, comme tu es",
+      "category": "Love",
+      "generated_at": "2026-12-08T19:29:59.715069"
+    },
+    {
+      "english": "Tonight, I want you near me.",
+      "french": "Ce soir, je te veux près de moi.",
+      "transliteration": "Ce soir, je te veux pres de moi",
+      "category": "Love",
+      "generated_at": "2026-12-08T19:29:59.715084"
+    },
+    {
+      "english": "Come closer, I’ll take care of us.",
+      "french": "Approche-toi, je veille sur nous.",
+      "transliteration": "Approche-toi, je veille sur nous",
+      "category": "Love",
+      "generated_at": "2026-12-08T19:29:59.715085"
     }
   ],
-  "last_updated": "2026-12-08T06:28:25.747871"
+  "last_updated": "2026-12-08T19:29:59.715087"
 }
