@@ -31697,7 +31697,28 @@
       "transliteration": "Je vais bien, mer-si.",
       "category": "Small Talk",
       "generated_at": "2026-12-07T20:45:39.363467"
+    },
+    {
+      "english": "I’m not feeling well today, really.",
+      "french": "Je me sens pas bien aujourd’hui, vraiment.",
+      "transliteration": "Je m’sens pa bin aujourd’hui, vréman.",
+      "category": "Health",
+      "generated_at": "2026-12-08T01:57:17.157340"
+    },
+    {
+      "english": "I have a headache, it’s getting worse.",
+      "french": "J’ai mal à la tête, ça empire.",
+      "transliteration": "Jè mal a la tet, sa ɛmip.",
+      "category": "Health",
+      "generated_at": "2026-12-08T01:57:17.157353"
+    },
+    {
+      "english": "My throat hurts when I swallow.",
+      "french": "J’ai mal à la gorge quand j’avale.",
+      "transliteration": "Jè mal a la gorsh quand j’aval.",
+      "category": "Health",
+      "generated_at": "2026-12-08T01:57:17.157355"
     }
   ],
-  "last_updated": "2026-12-07T20:45:39.363469"
+  "last_updated": "2026-12-08T01:57:17.157356"
 }
