@@ -31886,7 +31886,28 @@
       "transliteration": "C’est presque neuf, vraimen?",
       "category": "Numbers",
       "generated_at": "2026-12-11T00:04:04.689984"
+    },
+    {
+      "english": "I forgive, without carrying the blame.",
+      "french": "Je te pardonne, sans garder la rancune.",
+      "transliteration": "Je te par-don, san gar-dé la ran-Kyun.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T05:51:18.099572"
+    },
+    {
+      "english": "I let it go, right now.",
+      "french": "Je lâche prise, là, tout de suite.",
+      "transliteration": "Je lach-priz, la, tout de suite.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T05:51:18.099590"
+    },
+    {
+      "english": "I choose calm, instead of resentment.",
+      "french": "Je choisis le calme, pas la rancœur.",
+      "transliteration": "Je choi-sis le calme, pas la ran-Keur.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T05:51:18.099593"
     }
   ],
-  "last_updated": "2026-12-11T00:04:04.689986"
+  "last_updated": "2026-12-11T05:51:18.099595"
 }
