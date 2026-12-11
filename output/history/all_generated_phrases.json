@@ -31865,7 +31865,28 @@
       "transliteration": "Parl kan mem, mem an-pa-fai.",
       "category": "Motivation",
       "generated_at": "2026-12-10T08:20:16.241097"
+    },
+    {
+      "english": "I’ll call you at three.",
+      "french": "Je te rappelle à trois heures.",
+      "transliteration": "Je te rappele a trois eur",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T00:04:04.689964"
+    },
+    {
+      "english": "We meet at noon, okay?",
+      "french": "On se voit à midi, d’accord ?",
+      "transliteration": "On se voit a midi, daccord?",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T00:04:04.689982"
+    },
+    {
+      "english": "It’s almost nine, really?",
+      "french": "C’est presque neuf, vraiment ?",
+      "transliteration": "C’est presque neuf, vraimen?",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T00:04:04.689984"
     }
   ],
-  "last_updated": "2026-12-10T08:20:16.241098"
+  "last_updated": "2026-12-11T00:04:04.689986"
 }
