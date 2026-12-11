@@ -31907,7 +31907,28 @@
       "transliteration": "Je choi-sis le calme, pas la ran-Keur.",
       "category": "Forgiveness",
       "generated_at": "2026-12-11T05:51:18.099593"
+    },
+    {
+      "english": "Start now, même si c’est imparfait.",
+      "french": "Commence maintenant, même si c’est imparfait.",
+      "transliteration": "Kommece maintenant, meme si c’est imparfait",
+      "category": "Success",
+      "generated_at": "2026-12-11T09:46:08.056941"
+    },
+    {
+      "english": "Take a breath, then go.",
+      "french": "Respire, puis avance.",
+      "transliteration": "Re-spire, puis avan-se",
+      "category": "Success",
+      "generated_at": "2026-12-11T09:46:08.056954"
+    },
+    {
+      "english": "Do it for you, not them.",
+      "french": "Fais-le pour toi, pas pour eux.",
+      "transliteration": "Fei-le pour toi, pa pour euh",
+      "category": "Success",
+      "generated_at": "2026-12-11T09:46:08.056956"
     }
   ],
-  "last_updated": "2026-12-11T05:51:18.099595"
+  "last_updated": "2026-12-11T09:46:08.056958"
 }
