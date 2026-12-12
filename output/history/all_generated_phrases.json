@@ -31991,7 +31991,28 @@
       "transliteration": "Je souffle, et l’espoir revient.",
       "category": "Hope",
       "generated_at": "2026-12-12T10:09:36.625739"
+    },
+    {
+      "english": "What time does it start, exactly?",
+      "french": "À quelle heure, exactement, ça commence ?",
+      "transliteration": "A kell heure exaKteman sa komans",
+      "category": "Time",
+      "generated_at": "2026-12-12T23:04:01.160193"
+    },
+    {
+      "english": "I’ll be back in ten minutes.",
+      "french": "Je reviens dans dix minutes.",
+      "transliteration": "Je reVèan dan dis minit",
+      "category": "Time",
+      "generated_at": "2026-12-12T23:04:01.160207"
+    },
+    {
+      "english": "Come on, we’re late again.",
+      "french": "Allez, on est encore en retard.",
+      "transliteration": "A lè, on è ankor an ra taR",
+      "category": "Time",
+      "generated_at": "2026-12-12T23:04:01.160209"
     }
   ],
-  "last_updated": "2026-12-12T10:09:36.625740"
+  "last_updated": "2026-12-12T23:04:01.160211"
 }
