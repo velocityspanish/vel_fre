@@ -31949,7 +31949,28 @@
       "transliteration": "Le KOU-raJ, sèt di-ya-LLER kan MÊM",
       "category": "Courage",
       "generated_at": "2026-12-12T00:27:45.532628"
+    },
+    {
+      "english": "Thanks for being patient with me.",
+      "french": "Merci d’avoir été patient avec moi.",
+      "transliteration": "Mer-si d’a-voir été pa-tient av-ec moi",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T05:52:09.049024"
+    },
+    {
+      "english": "You can go first, no rush.",
+      "french": "Tu peux passer d’abord, sans te presser.",
+      "transliteration": "Tu peus pas-sar d’a-bord, sans te pre-sse",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T05:52:09.049036"
+    },
+    {
+      "english": "I’m sorry, I didn’t mean that.",
+      "french": "Pardon, je ne voulais pas dire ça.",
+      "transliteration": "Par-don, je ne vou-lai pas di-re ça",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T05:52:09.049039"
     }
   ],
-  "last_updated": "2026-12-12T00:27:45.532630"
+  "last_updated": "2026-12-12T05:52:09.049041"
 }
