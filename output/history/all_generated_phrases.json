@@ -31928,7 +31928,28 @@
       "transliteration": "Fei-le pour toi, pa pour euh",
       "category": "Success",
       "generated_at": "2026-12-11T09:46:08.056956"
+    },
+    {
+      "english": "Breathe, then do the hard thing.",
+      "french": "Respire, puis fais la chose difficile.",
+      "transliteration": "Re-sPIRE, pui fais la choz dif-fi-SIL",
+      "category": "Courage",
+      "generated_at": "2026-12-12T00:27:45.532614"
+    },
+    {
+      "english": "Even if I’m scared, I go on.",
+      "french": "Même si j’ai peur, je continue.",
+      "transliteration": "MÊ-me si j’ai PEUR, je kon-Ti-NYU",
+      "category": "Courage",
+      "generated_at": "2026-12-12T00:27:45.532626"
+    },
+    {
+      "english": "Courage, c’est y aller quand même.",
+      "french": "Le courage, c’est d’y aller quand même.",
+      "transliteration": "Le KOU-raJ, sèt di-ya-LLER kan MÊM",
+      "category": "Courage",
+      "generated_at": "2026-12-12T00:27:45.532628"
     }
   ],
-  "last_updated": "2026-12-11T09:46:08.056958"
+  "last_updated": "2026-12-12T00:27:45.532630"
 }
