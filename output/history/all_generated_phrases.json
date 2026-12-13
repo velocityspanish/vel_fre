@@ -32054,7 +32054,28 @@
       "transliteration": "Je laisse la journée être simple.",
       "category": "Joy",
       "generated_at": "2026-12-13T07:59:42.449914"
+    },
+    {
+      "english": "Hey, long time no see!",
+      "french": "Salut, ça fait un bail !",
+      "transliteration": "Salut, ça fait un bail!",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T22:49:47.701009"
+    },
+    {
+      "english": "Good afternoon, how’s everything going?",
+      "french": "Bonjour, tout se passe bien ?",
+      "transliteration": "Bon-zhour, tout se passe bien?",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T22:49:47.701022"
+    },
+    {
+      "english": "Morning! Ready for today?",
+      "french": "Coucou, prêt(e) pour aujourd’hui ?",
+      "transliteration": "Cou-cou, prêt(e) pour au-jour-d’hui?",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T22:49:47.701024"
     }
   ],
-  "last_updated": "2026-12-13T07:59:42.449916"
+  "last_updated": "2026-12-13T22:49:47.701026"
 }
