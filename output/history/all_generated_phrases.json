@@ -32075,7 +32075,28 @@
       "transliteration": "Cou-cou, prêt(e) pour au-jour-d’hui?",
       "category": "Greetings",
       "generated_at": "2026-12-13T22:49:47.701024"
+    },
+    {
+      "english": "How is your mom doing today?",
+      "french": "Ta maman va bien aujourd'hui ?",
+      "transliteration": "Ta ma-man va bi-an au-jour-d'hui?",
+      "category": "Family",
+      "generated_at": "2026-12-14T03:46:23.004640"
+    },
+    {
+      "english": "Dad is cooking something at home.",
+      "french": "Papa cuisine à la maison, là.",
+      "transliteration": "Pa-pa cui-zin à la mai-zon, là.",
+      "category": "Family",
+      "generated_at": "2026-12-14T03:46:23.004655"
+    },
+    {
+      "english": "My sister texted me earlier.",
+      "french": "Ma sœur m'a envoyé un message.",
+      "transliteration": "Ma sœu-r m'a an-vo-yé un ma-sage.",
+      "category": "Family",
+      "generated_at": "2026-12-14T03:46:23.004657"
     }
   ],
-  "last_updated": "2026-12-13T22:49:47.701026"
+  "last_updated": "2026-12-14T03:46:23.004660"
 }
