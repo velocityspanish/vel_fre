@@ -32096,7 +32096,28 @@
       "transliteration": "Ma sœu-r m'a an-vo-yé un ma-sage.",
       "category": "Family",
       "generated_at": "2026-12-14T03:46:23.004657"
+    },
+    {
+      "english": "I open the curtains, it feels bright.",
+      "french": "J’ouvre les rideaux, il fait lumineux.",
+      "transliteration": "Zhu-vre leh ri-do, il feh lu-mi-nyo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:37:37.694468"
+    },
+    {
+      "english": "I make coffee and wait for it.",
+      "french": "Je prépare le café, j’attends que ça chauffe.",
+      "transliteration": "Zhuh pre-par le kafé, jattan ke sa shoff",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:37:37.694480"
+    },
+    {
+      "english": "I head to the bathroom, quick shower.",
+      "french": "Je vais à la salle de bain, douche rapide.",
+      "transliteration": "Zhuh vay ah lah sall de ben, douche ra-pid",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:37:37.694482"
     }
   ],
-  "last_updated": "2026-12-14T03:46:23.004660"
+  "last_updated": "2026-12-14T08:37:37.694484"
 }
