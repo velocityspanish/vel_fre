@@ -32117,7 +32117,28 @@
       "transliteration": "Zhuh vay ah lah sall de ben, douche ra-pid",
       "category": "Daily Routine",
       "generated_at": "2026-12-14T08:37:37.694482"
+    },
+    {
+      "english": "Good morning, what’s your recommendation?",
+      "french": "Bonjour, vous conseillez quoi aujourd’hui ?",
+      "transliteration": "B on jour, vouz conseillez quoi aujourd’hui?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-15T03:33:56.727601"
+    },
+    {
+      "english": "I’d like a latte, please.",
+      "french": "Je voudrais un latte, s’il vous plaît.",
+      "transliteration": "Je voudrais un latte, s’il vous plaît.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-15T03:33:56.727619"
+    },
+    {
+      "english": "Make it decaf, please.",
+      "french": "Sans caféine, s’il vous plaît.",
+      "transliteration": "Sans ka féine, s’il vous plaît.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-15T03:33:56.727620"
     }
   ],
-  "last_updated": "2026-12-14T08:37:37.694484"
+  "last_updated": "2026-12-15T03:33:56.727622"
 }
