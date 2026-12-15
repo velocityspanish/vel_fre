@@ -32159,7 +32159,28 @@
       "transliteration": "Je m-o-toriz a chang-e davi",
       "category": "Creativity",
       "generated_at": "2026-12-15T10:03:48.386096"
+    },
+    {
+      "english": "Sorry, I spilled your drink, didn’t I?",
+      "french": "Désolé, j’ai renversé ton verre, hein ?",
+      "transliteration": "Désolé, j’ai renversé ton verre, ein?",
+      "category": "Apologizing",
+      "generated_at": "2026-12-15T14:42:26.295072"
+    },
+    {
+      "english": "Sorry, I cut in line by mistake.",
+      "french": "Pardon, je me suis glissé devant, par erreur.",
+      "transliteration": "Pardon, je me suis glissé devant, par érreur.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-15T14:42:26.295089"
+    },
+    {
+      "english": "Sorry, I’m late again, it’s my bad.",
+      "french": "Désolé, je suis encore en retard, vraiment.",
+      "transliteration": "Désolé, je suis encore en retard, vrémen.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-15T14:42:26.295091"
     }
   ],
-  "last_updated": "2026-12-15T10:03:48.386098"
+  "last_updated": "2026-12-15T14:42:26.295093"
 }
