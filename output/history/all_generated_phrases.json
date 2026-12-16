@@ -32201,7 +32201,28 @@
       "transliteration": "Tu peux compter sur moi, tout le temps.",
       "category": "Friendship",
       "generated_at": "2026-12-16T02:56:19.898643"
+    },
+    {
+      "english": "Shoulders down, breathe, keep going.",
+      "french": "Baisse les épaules, respire, continue.",
+      "transliteration": "Baisse lé zepol, respire, kontinye",
+      "category": "Strength",
+      "generated_at": "2026-12-16T05:55:49.314635"
+    },
+    {
+      "english": "Keep your balance, don’t rush it.",
+      "french": "Garde l’équilibre, ne te presse pas.",
+      "transliteration": "Gard lékilibre, ne te pèse pas",
+      "category": "Strength",
+      "generated_at": "2026-12-16T05:55:49.314651"
+    },
+    {
+      "english": "Stand tall, breathe, stay calm.",
+      "french": "Tiens-toi droit, respire, reste calme.",
+      "transliteration": "Tians-toi drwa, respire, reste calm",
+      "category": "Strength",
+      "generated_at": "2026-12-16T05:55:49.314653"
     }
   ],
-  "last_updated": "2026-12-16T02:56:19.898645"
+  "last_updated": "2026-12-16T05:55:49.314655"
 }
