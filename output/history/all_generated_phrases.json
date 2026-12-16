@@ -32264,7 +32264,28 @@
       "transliteration": "Je rale-ntis, je parle mie",
       "category": "Growth",
       "generated_at": "2026-12-16T17:56:23.505988"
+    },
+    {
+      "english": "Exhale, and don’t force it.",
+      "french": "Expire, sans forcer.",
+      "transliteration": "Ehx-pire, san forssé",
+      "category": "Patience",
+      "generated_at": "2026-12-16T21:01:49.030747"
+    },
+    {
+      "english": "Be patient, it’ll come around.",
+      "french": "Patiente, ça va venir.",
+      "transliteration": "Pa-tien-te, sa va ve-ni-r",
+      "category": "Patience",
+      "generated_at": "2026-12-16T21:01:49.030761"
+    },
+    {
+      "english": "Hold on, but stay light.",
+      "french": "Accroche-toi, mais reste léger.",
+      "transliteration": "A-krosh-toi, mé re-ste lé-jé",
+      "category": "Patience",
+      "generated_at": "2026-12-16T21:01:49.030763"
     }
   ],
-  "last_updated": "2026-12-16T17:56:23.505990"
+  "last_updated": "2026-12-16T21:01:49.030765"
 }
