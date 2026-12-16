@@ -32180,7 +32180,28 @@
       "transliteration": "Désolé, je suis encore en retard, vrémen.",
       "category": "Apologizing",
       "generated_at": "2026-12-15T14:42:26.295091"
+    },
+    {
+      "english": "I’m here, even when you’re down.",
+      "french": "Je suis là, même quand ça va mal.",
+      "transliteration": "Je suis là, menm quand sa va mal.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T02:56:19.898627"
+    },
+    {
+      "english": "Thanks for being my safe place.",
+      "french": "Merci d’être mon endroit sûr.",
+      "transliteration": "Merci d’être mon endroit sûr.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T02:56:19.898641"
+    },
+    {
+      "english": "You can count on me, always.",
+      "french": "Tu peux compter sur moi, tout le temps.",
+      "transliteration": "Tu peux compter sur moi, tout le temps.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T02:56:19.898643"
     }
   ],
-  "last_updated": "2026-12-15T14:42:26.295093"
+  "last_updated": "2026-12-16T02:56:19.898645"
 }
