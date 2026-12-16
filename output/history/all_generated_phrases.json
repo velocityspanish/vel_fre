@@ -32222,7 +32222,28 @@
       "transliteration": "Tians-toi drwa, respire, reste calm",
       "category": "Strength",
       "generated_at": "2026-12-16T05:55:49.314653"
+    },
+    {
+      "english": "Good evening, where can I exchange money?",
+      "french": "Bonsoir, vous savez où échanger de l'argent ?",
+      "transliteration": "Bonsoir, vou savez ou echanje de l'argan?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T08:57:35.416915"
+    },
+    {
+      "english": "Is there a pharmacy nearby, please?",
+      "french": "Il y a une pharmacie pas loin, s'il vous plaît ?",
+      "transliteration": "Il y a une pharmacie pas loin, sil vou plait?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T08:57:35.416931"
+    },
+    {
+      "english": "How much is a day ticket, exactly?",
+      "french": "C'est combien pour un pass journée, au juste ?",
+      "transliteration": "C'est combien pour un pass journé, o djoust?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T08:57:35.416935"
     }
   ],
-  "last_updated": "2026-12-16T05:55:49.314655"
+  "last_updated": "2026-12-16T08:57:35.416938"
 }
