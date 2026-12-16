@@ -32243,7 +32243,28 @@
       "transliteration": "C'est combien pour un pass journé, o djoust?",
       "category": "Travel",
       "generated_at": "2026-12-16T08:57:35.416935"
+    },
+    {
+      "english": "I try again, calmly.",
+      "french": "J’y reviens, calmement.",
+      "transliteration": "Ji reviens, kalmement",
+      "category": "Growth",
+      "generated_at": "2026-12-16T17:56:23.505975"
+    },
+    {
+      "english": "Small wins add up, today.",
+      "french": "Les petites victoires comptent, aujourd’hui.",
+      "transliteration": "Le peti-viktoir kont compt, aujourd’hui",
+      "category": "Growth",
+      "generated_at": "2026-12-16T17:56:23.505987"
+    },
+    {
+      "english": "I slow down, and speak better.",
+      "french": "Je ralentis, je parle mieux.",
+      "transliteration": "Je rale-ntis, je parle mie",
+      "category": "Growth",
+      "generated_at": "2026-12-16T17:56:23.505988"
     }
   ],
-  "last_updated": "2026-12-16T08:57:35.416938"
+  "last_updated": "2026-12-16T17:56:23.505990"
 }
