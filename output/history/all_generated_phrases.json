@@ -32327,7 +32327,28 @@
       "transliteration": "Je peux avoir des frits avèk ça?",
       "category": "Food",
       "generated_at": "2026-12-17T14:18:14.555736"
+    },
+    {
+      "english": "I’m a bit dizzy, today.",
+      "french": "Je suis un peu étourdi, aujourd’hui.",
+      "transliteration": "Je suis un peu ettourdi, aujourd’hui.",
+      "category": "Health",
+      "generated_at": "2026-12-17T17:55:19.647170"
+    },
+    {
+      "english": "My stomach feels upset right now.",
+      "french": "J’ai le ventre noué, là.",
+      "transliteration": "J’ai le ventre noué, la.",
+      "category": "Health",
+      "generated_at": "2026-12-17T17:55:19.647185"
+    },
+    {
+      "english": "I have a runny nose, all day.",
+      "french": "J’ai le nez qui coule, toute la journée.",
+      "transliteration": "J’ai le nez qui coule, toute la journée.",
+      "category": "Health",
+      "generated_at": "2026-12-17T17:55:19.647186"
     }
   ],
-  "last_updated": "2026-12-17T14:18:14.555738"
+  "last_updated": "2026-12-17T17:55:19.647187"
 }
