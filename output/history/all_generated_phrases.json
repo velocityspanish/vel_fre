@@ -32285,7 +32285,28 @@
       "transliteration": "A-krosh-toi, mé re-ste lé-jé",
       "category": "Patience",
       "generated_at": "2026-12-16T21:01:49.030763"
+    },
+    {
+      "english": "Turn right at the next street, please.",
+      "french": "Tournez à droite à la prochaine rue, s'il vous plaît.",
+      "transliteration": "Tournez à droite à la prochaine rue, s'il vous plaît.",
+      "category": "Directions",
+      "generated_at": "2026-12-17T00:58:42.856451"
+    },
+    {
+      "english": "Go straight ahead, don't worry, you'll see it.",
+      "french": "Continue tout droit, t'inquiète, tu le verras.",
+      "transliteration": "Continue tout droit, t'inquiète, tu le verras.",
+      "category": "Directions",
+      "generated_at": "2026-12-17T00:58:42.856468"
+    },
+    {
+      "english": "Take the first left, then keep going.",
+      "french": "Fais le premier virage à gauche, et continue.",
+      "transliteration": "Fais le premier virage à gauche, et continue.",
+      "category": "Directions",
+      "generated_at": "2026-12-17T00:58:42.856470"
     }
   ],
-  "last_updated": "2026-12-16T21:01:49.030765"
+  "last_updated": "2026-12-17T00:58:42.856471"
 }
