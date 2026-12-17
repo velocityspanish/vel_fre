@@ -32306,7 +32306,28 @@
       "transliteration": "Fais le premier virage à gauche, et continue.",
       "category": "Directions",
       "generated_at": "2026-12-17T00:58:42.856470"
+    },
+    {
+      "english": "I’ll grab a quick sandwich, ok?",
+      "french": "Je prends un sandwich, ça te va ?",
+      "transliteration": "Je prânns un sandwich, ça te va?",
+      "category": "Food",
+      "generated_at": "2026-12-17T14:18:14.555719"
+    },
+    {
+      "english": "Is this pizza good, really?",
+      "french": "Cette pizza est vraiment bonne ?",
+      "transliteration": "Cette piza est vraiment bonne?",
+      "category": "Food",
+      "generated_at": "2026-12-17T14:18:14.555734"
+    },
+    {
+      "english": "Can I get fries with that?",
+      "french": "Je peux avoir des frites avec ça ?",
+      "transliteration": "Je peux avoir des frits avèk ça?",
+      "category": "Food",
+      "generated_at": "2026-12-17T14:18:14.555736"
     }
   ],
-  "last_updated": "2026-12-17T00:58:42.856471"
+  "last_updated": "2026-12-17T14:18:14.555738"
 }
