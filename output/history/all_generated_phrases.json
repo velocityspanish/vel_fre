@@ -32411,7 +32411,28 @@
       "transliteration": "Je te suis rekon-na-ssan pour ton sou-tee-en.",
       "category": "Gratitude",
       "generated_at": "2026-12-18T17:43:43.860249"
+    },
+    {
+      "english": "I’m ready, let’s go.",
+      "french": "Je suis prêt, on y va.",
+      "transliteration": "Je suis prê, on y va.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:49:36.402545"
+    },
+    {
+      "english": "I believe in myself today.",
+      "french": "Je crois en moi, aujourd’hui.",
+      "transliteration": "Je crois an mwa, o-tod-jui.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:49:36.402564"
+    },
+    {
+      "english": "It’s okay, I’ll manage.",
+      "french": "C’est bon, je vais gérer.",
+      "transliteration": "Se bon, je vais jé-ré.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:49:36.402566"
     }
   ],
-  "last_updated": "2026-12-18T17:43:43.860251"
+  "last_updated": "2026-12-18T22:49:36.402568"
 }
