@@ -32369,7 +32369,28 @@
       "transliteration": "Je re-la-sh mes e-pôl, p’tit a p’tit",
       "category": "Happiness",
       "generated_at": "2026-12-17T22:50:03.364003"
+    },
+    {
+      "english": "Hi there, ready to practice French?",
+      "french": "Salut, tu es prêt à pratiquer le français ?",
+      "transliteration": "Salut, tu es prêt à pratiquer le français?",
+      "category": "Introductions",
+      "generated_at": "2026-12-18T13:49:25.837495"
+    },
+    {
+      "english": "Hey, what’s new with you today?",
+      "french": "Eh, alors, tu as du neuf aujourd’hui ?",
+      "transliteration": "Eh, alors, tu as du neuf aujourd’hui?",
+      "category": "Introductions",
+      "generated_at": "2026-12-18T13:49:25.837507"
+    },
+    {
+      "english": "Hi! How’s everything going for you?",
+      "french": "Salut ! Tout va bien pour toi ?",
+      "transliteration": "Salut! Tout va bien pour toi?",
+      "category": "Introductions",
+      "generated_at": "2026-12-18T13:49:25.837509"
     }
   ],
-  "last_updated": "2026-12-17T22:50:03.364005"
+  "last_updated": "2026-12-18T13:49:25.837511"
 }
