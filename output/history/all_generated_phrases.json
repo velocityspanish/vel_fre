@@ -32390,7 +32390,28 @@
       "transliteration": "Salut! Tout va bien pour toi?",
       "category": "Introductions",
       "generated_at": "2026-12-18T13:49:25.837509"
+    },
+    {
+      "english": "Merci, ça m’a vraiment aidé.",
+      "french": "Merci, ça m’a vraiment aidé.",
+      "transliteration": "Meh-see, sa ma vrayment aid-é.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T17:43:43.860234"
+    },
+    {
+      "english": "Merci, j’ai mieux respiré après ça.",
+      "french": "Merci, j’ai mieux respiré après ça.",
+      "transliteration": "Meh-see, jai mee-oh respireh aprè sa.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T17:43:43.860248"
+    },
+    {
+      "english": "Je te suis reconnaissant pour ton soutien.",
+      "french": "Je te suis reconnaissant pour ton soutien.",
+      "transliteration": "Je te suis rekon-na-ssan pour ton sou-tee-en.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T17:43:43.860249"
     }
   ],
-  "last_updated": "2026-12-18T13:49:25.837511"
+  "last_updated": "2026-12-18T17:43:43.860251"
 }
