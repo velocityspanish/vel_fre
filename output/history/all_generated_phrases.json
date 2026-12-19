@@ -32453,7 +32453,28 @@
       "transliteration": "C’est a quelle page, aujourd’hui?",
       "category": "School",
       "generated_at": "2026-12-19T13:12:03.537837"
+    },
+    {
+      "english": "I forgive, without excusing what happened.",
+      "french": "Je te pardonne, sans excuser ce qui s'est passé.",
+      "transliteration": "Je te par-don, san e-xuss-eh suh keh s'est pah-sé.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T17:00:16.541459"
+    },
+    {
+      "english": "I turn the page, and move forward.",
+      "french": "Je tourne la page, et j’avance.",
+      "transliteration": "Je tourn-la pahj, eh ja-vanç.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T17:00:16.541474"
+    },
+    {
+      "english": "I let go of the grudge today.",
+      "french": "Je lâche la rancune, aujourd’hui.",
+      "transliteration": "Je lach-la ran-kyun, oh-zhoor-d'hui.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-19T17:00:16.541476"
     }
   ],
-  "last_updated": "2026-12-19T13:12:03.537838"
+  "last_updated": "2026-12-19T17:00:16.541477"
 }
