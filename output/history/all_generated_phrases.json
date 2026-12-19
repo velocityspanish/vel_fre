@@ -32432,7 +32432,28 @@
       "transliteration": "Se bon, je vais jé-ré.",
       "category": "Confidence",
       "generated_at": "2026-12-18T22:49:36.402566"
+    },
+    {
+      "english": "Where do we hand in homework?",
+      "french": "On rend les devoirs où, déjà ?",
+      "transliteration": "On rend les devoirs ou déja?",
+      "category": "School",
+      "generated_at": "2026-12-19T13:12:03.537821"
+    },
+    {
+      "english": "I’m ready to start the lesson.",
+      "french": "Je suis prêt(e), on commence ?",
+      "transliteration": "Je suis prete, on commence?",
+      "category": "School",
+      "generated_at": "2026-12-19T13:12:03.537836"
+    },
+    {
+      "english": "What page is it on?",
+      "french": "C’est à quelle page, aujourd’hui ?",
+      "transliteration": "C’est a quelle page, aujourd’hui?",
+      "category": "School",
+      "generated_at": "2026-12-19T13:12:03.537837"
     }
   ],
-  "last_updated": "2026-12-18T22:49:36.402568"
+  "last_updated": "2026-12-19T13:12:03.537838"
 }
