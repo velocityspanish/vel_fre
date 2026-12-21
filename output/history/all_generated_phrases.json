@@ -32579,7 +32579,28 @@
       "transliteration": "An kas de dot, fay luh pro- shen pah",
       "category": "Success",
       "generated_at": "2026-12-21T16:50:49.051072"
+    },
+    {
+      "english": "Do you have time right now?",
+      "french": "Tu as une minute, là, tout de suite ?",
+      "transliteration": "Tu az uneh minnute, la, tout deh suite?",
+      "category": "Work",
+      "generated_at": "2026-12-21T21:03:08.066763"
+    },
+    {
+      "english": "I’ll be there in five minutes.",
+      "french": "J’arrive dans cinq minutes.",
+      "transliteration": "J-arrive dan cinq minuit.",
+      "category": "Work",
+      "generated_at": "2026-12-21T21:03:08.066776"
+    },
+    {
+      "english": "Hold on, I’ll check.",
+      "french": "Attends, je vérifie.",
+      "transliteration": "At-tan, j’vérif-i.",
+      "category": "Work",
+      "generated_at": "2026-12-21T21:03:08.066778"
     }
   ],
-  "last_updated": "2026-12-21T16:50:49.051074"
+  "last_updated": "2026-12-21T21:03:08.066780"
 }
