@@ -32558,7 +32558,28 @@
       "transliteration": "Je dis la vérité, mêm si ça fait mal.",
       "category": "Courage",
       "generated_at": "2026-12-20T22:25:46.646058"
+    },
+    {
+      "english": "Relax, you’re doing your best.",
+      "french": "Détends-toi, tu fais de ton mieux.",
+      "transliteration": "Deh-tanh-toi, tu fey de ton mayeur",
+      "category": "Success",
+      "generated_at": "2026-12-21T16:50:49.051057"
+    },
+    {
+      "english": "Okay, start small and keep going.",
+      "french": "Allez, commence petit et continue.",
+      "transliteration": "A-llez, com-man-se p’ti et kon-ti-nu",
+      "category": "Success",
+      "generated_at": "2026-12-21T16:50:49.051070"
+    },
+    {
+      "english": "When in doubt, take the next step.",
+      "french": "En cas de doute, fais le prochain pas.",
+      "transliteration": "An kas de dot, fay luh pro- shen pah",
+      "category": "Success",
+      "generated_at": "2026-12-21T16:50:49.051072"
     }
   ],
-  "last_updated": "2026-12-20T22:25:46.646060"
+  "last_updated": "2026-12-21T16:50:49.051074"
 }
