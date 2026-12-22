@@ -32663,7 +32663,28 @@
       "transliteration": "Le na-ja-z arriv vite",
       "category": "Weather",
       "generated_at": "2026-12-22T19:17:24.493478"
+    },
+    {
+      "english": "It’s already seven, time flies.",
+      "french": "Il est déjà sept, le temps passe vite.",
+      "transliteration": "Il e deja sept, le temps passe vite",
+      "category": "Time",
+      "generated_at": "2026-12-22T23:51:38.866956"
+    },
+    {
+      "english": "Wait, it’s only ten past.",
+      "french": "Attends, on n’est qu’à dix heures dix.",
+      "transliteration": "Attans, on n’est ku a diz eur diz",
+      "category": "Time",
+      "generated_at": "2026-12-22T23:51:38.866970"
+    },
+    {
+      "english": "We have fifteen minutes to spare.",
+      "french": "On a quinze minutes de marge.",
+      "transliteration": "On a quinze minutes de marge",
+      "category": "Time",
+      "generated_at": "2026-12-22T23:51:38.866971"
     }
   ],
-  "last_updated": "2026-12-22T19:17:24.493480"
+  "last_updated": "2026-12-22T23:51:38.866973"
 }
