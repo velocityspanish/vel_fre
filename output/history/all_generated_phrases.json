@@ -32621,7 +32621,28 @@
       "transliteration": "Tu peux re-comman-ser au-jour-d’hui",
       "category": "Self Improvement",
       "generated_at": "2026-12-22T01:27:31.869392"
+    },
+    {
+      "english": "Hi there, how are you doing today?",
+      "french": "Salut, tu vas bien aujourd’hui ?",
+      "transliteration": "Salü, tu va biè aujourd’hui?",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T14:59:50.450893"
+    },
+    {
+      "english": "Good evening, hope you’re doing well.",
+      "french": "Bonsoir, j’espère que tu vas bien.",
+      "transliteration": "Bonsouar, j’espère que tu va biè.",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T14:59:50.450912"
+    },
+    {
+      "english": "Hey, are you free for a quick chat?",
+      "french": "Salut, t’as deux minutes ?",
+      "transliteration": "Salü, t’as deu mi-nut?",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T14:59:50.450914"
     }
   ],
-  "last_updated": "2026-12-22T01:27:31.869394"
+  "last_updated": "2026-12-22T14:59:50.450915"
 }
