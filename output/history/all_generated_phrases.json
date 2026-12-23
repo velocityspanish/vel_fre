@@ -32684,7 +32684,28 @@
       "transliteration": "On a quinze minutes de marge",
       "category": "Time",
       "generated_at": "2026-12-22T23:51:38.866971"
+    },
+    {
+      "english": "You look fantastic, like always.",
+      "french": "Tu as vraiment la classe, comme d’habitude.",
+      "transliteration": "Tu a vré-man la klasse, kom da-bi-tüd",
+      "category": "Compliments",
+      "generated_at": "2026-12-23T14:51:39.840586"
+    },
+    {
+      "english": "Your smile makes my day.",
+      "french": "Ton sourire, ça me met de bonne humeur.",
+      "transliteration": "Ton so-uri-r, ça me met de bon humeu-r",
+      "category": "Compliments",
+      "generated_at": "2026-12-23T14:51:39.840610"
+    },
+    {
+      "english": "That outfit suits you perfectly.",
+      "french": "Cette tenue te va super bien.",
+      "transliteration": "Set ten-üet te va su-per bien",
+      "category": "Compliments",
+      "generated_at": "2026-12-23T14:51:39.840612"
     }
   ],
-  "last_updated": "2026-12-22T23:51:38.866973"
+  "last_updated": "2026-12-23T14:51:39.840614"
 }
