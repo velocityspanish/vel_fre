@@ -32705,7 +32705,28 @@
       "transliteration": "Set ten-üet te va su-per bien",
       "category": "Compliments",
       "generated_at": "2026-12-23T14:51:39.840612"
+    },
+    {
+      "english": "Hello, could I have a quick espresso?",
+      "french": "Bonjour, je peux avoir un espresso rapide ?",
+      "transliteration": "Bon-jour, je peuh ay-voir un es-PRESS-oh ra-PID",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-23T19:00:53.028408"
+    },
+    {
+      "english": "I’ll take a small café crème, please.",
+      "french": "Je prends un petit café crème, s’il te plaît.",
+      "transliteration": "Je prehn un pe-teet ka-fay krèm, seel teuh plait",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-23T19:00:53.028422"
+    },
+    {
+      "english": "Do you have oat milk instead of dairy?",
+      "french": "Vous avez du lait d’avoine, à la place ?",
+      "transliteration": "Voo zavez doo layt da-voine, a la platz",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-23T19:00:53.028424"
     }
   ],
-  "last_updated": "2026-12-23T14:51:39.840614"
+  "last_updated": "2026-12-23T19:00:53.028426"
 }
