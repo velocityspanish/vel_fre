@@ -32789,7 +32789,28 @@
       "transliteration": "Épaules basses, relâche, puis concentre-toi.",
       "category": "Strength",
       "generated_at": "2026-12-24T18:43:21.372017"
+    },
+    {
+      "english": "I carry on, even if it hurts.",
+      "french": "Je continue, même si ça fait mal.",
+      "transliteration": "Zhuh con-TIN-yuh, meh si sah fē mal",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T23:28:46.054976"
+    },
+    {
+      "english": "I fall apart, then I regroup.",
+      "french": "Je craque, puis je me recentre.",
+      "transliteration": "Zhuh krak, pwee zhuh muh ruh-sain-truh",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T23:28:46.054990"
+    },
+    {
+      "english": "I keep going, step by step.",
+      "french": "J’avance, étape par étape.",
+      "transliteration": "Zhaan-vans, eh-tap par eh-tap",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T23:28:46.054991"
     }
   ],
-  "last_updated": "2026-12-24T18:43:21.372019"
+  "last_updated": "2026-12-24T23:28:46.054992"
 }
