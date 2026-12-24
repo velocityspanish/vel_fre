@@ -32747,7 +32747,28 @@
       "transliteration": "Sans tes pié, i-si è man-tenant.",
       "category": "Balance",
       "generated_at": "2026-12-23T23:45:21.385224"
+    },
+    {
+      "english": "I’m calm, I can handle this.",
+      "french": "Je suis calme, je gère.",
+      "transliteration": "Je suis kalm, je gère.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T14:49:23.981795"
+    },
+    {
+      "english": "Relax, you’ll be okay.",
+      "french": "Détends-toi, ça ira.",
+      "transliteration": "Dé-tends-toé, çai-ra.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T14:49:23.981811"
+    },
+    {
+      "english": "Breathe, let it pass.",
+      "french": "Respire, laisse passer.",
+      "transliteration": "Res-pi-re, laisse pas-ser.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T14:49:23.981812"
     }
   ],
-  "last_updated": "2026-12-23T23:45:21.385226"
+  "last_updated": "2026-12-24T14:49:23.981814"
 }
