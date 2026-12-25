@@ -32852,7 +32852,28 @@
       "transliteration": "Dou-cè-man, un pas après l’au-tre.",
       "category": "Patience",
       "generated_at": "2026-12-25T18:43:01.135902"
+    },
+    {
+      "english": "I love you, mais simplement, là.",
+      "french": "Je t’aime, simplement, là.",
+      "transliteration": "Je taim, simpléman, là",
+      "category": "Love",
+      "generated_at": "2026-12-25T23:27:56.194152"
+    },
+    {
+      "english": "Avec toi, tout devient plus doux.",
+      "french": "Avec toi, tout devient plus doux.",
+      "transliteration": "Avèk toi, tout devien plu dou",
+      "category": "Love",
+      "generated_at": "2026-12-25T23:27:56.194168"
+    },
+    {
+      "english": "Je pense à toi, même tard.",
+      "french": "Je pense à toi, même tard.",
+      "transliteration": "Je panç à toi, menm tar",
+      "category": "Love",
+      "generated_at": "2026-12-25T23:27:56.194170"
     }
   ],
-  "last_updated": "2026-12-25T18:43:01.135904"
+  "last_updated": "2026-12-25T23:27:56.194172"
 }
