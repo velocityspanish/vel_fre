@@ -32831,7 +32831,28 @@
       "transliteration": "Tu veun un coup de main? Bien sur",
       "category": "Kindness",
       "generated_at": "2026-12-25T14:44:34.502334"
+    },
+    {
+      "english": "Breathe in, and let go of worry.",
+      "french": "Inspire, puis lâche la mauvaise inquiétude.",
+      "transliteration": "In-sppire, puis laiche la mau-vai-ze in-quiet-ude.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T18:43:01.135881"
+    },
+    {
+      "english": "Take it easy, it’ll pass.",
+      "french": "Relaxe-toi, ça va passer.",
+      "transliteration": "Re-la-xe-toi, sa va pas-se.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T18:43:01.135899"
+    },
+    {
+      "english": "Slowly, one step at a time.",
+      "french": "Doucement, un pas après l’autre.",
+      "transliteration": "Dou-cè-man, un pas après l’au-tre.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T18:43:01.135902"
     }
   ],
-  "last_updated": "2026-12-25T14:44:34.502336"
+  "last_updated": "2026-12-25T18:43:01.135904"
 }
