@@ -32915,7 +32915,28 @@
       "transliteration": "Sa m’a bien fait rire.",
       "category": "Emotions",
       "generated_at": "2026-12-26T17:40:01.119473"
+    },
+    {
+      "english": "I’d like something sweet, please.",
+      "french": "Je voudrais quelque chose de sucré, s’il te plaît.",
+      "transliteration": "Je voudrais quelque chose de sucré, s’il te plaît.",
+      "category": "Food",
+      "generated_at": "2026-12-26T22:48:38.935551"
+    },
+    {
+      "english": "We should try that street food.",
+      "french": "On devrait goûter cette nourriture de rue.",
+      "transliteration": "On devrait goûter cette nourriture de rue.",
+      "category": "Food",
+      "generated_at": "2026-12-26T22:48:38.935566"
+    },
+    {
+      "english": "I’ll take the soup, not the salad.",
+      "french": "Je prends la soupe, pas la salade.",
+      "transliteration": "Je prends la soupe, pas la salade.",
+      "category": "Food",
+      "generated_at": "2026-12-26T22:48:38.935567"
     }
   ],
-  "last_updated": "2026-12-26T17:40:01.119475"
+  "last_updated": "2026-12-26T22:48:38.935568"
 }
