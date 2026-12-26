@@ -32873,7 +32873,28 @@
       "transliteration": "Je panç à toi, menm tar",
       "category": "Love",
       "generated_at": "2026-12-25T23:27:56.194170"
+    },
+    {
+      "english": "I feel feverish, this morning.",
+      "french": "Je me sens fiévreux, ce matin.",
+      "transliteration": "Je me san sfeh-ryoh, suh ma-tin",
+      "category": "Health",
+      "generated_at": "2026-12-26T14:08:23.617590"
+    },
+    {
+      "english": "I feel tired, I need rest.",
+      "french": "Je suis crevé, j’ai besoin de repos.",
+      "transliteration": "Je suis krev-eh, jai buh-zoin de ruh-poh",
+      "category": "Health",
+      "generated_at": "2026-12-26T14:08:23.617603"
+    },
+    {
+      "english": "My muscles ache, especially my legs.",
+      "french": "J’ai mal partout, surtout dans les jambes.",
+      "transliteration": "J’ai mal par-tou, suh-tou dan lay zhamb",
+      "category": "Health",
+      "generated_at": "2026-12-26T14:08:23.617605"
     }
   ],
-  "last_updated": "2026-12-25T23:27:56.194172"
+  "last_updated": "2026-12-26T14:08:23.617608"
 }
