@@ -32894,7 +32894,28 @@
       "transliteration": "J’ai mal par-tou, suh-tou dan lay zhamb",
       "category": "Health",
       "generated_at": "2026-12-26T14:08:23.617605"
+    },
+    {
+      "english": "I’m proud of you, really.",
+      "french": "Je suis vraiment fier de toi.",
+      "transliteration": "Je suis vraiment fier de toi.",
+      "category": "Emotions",
+      "generated_at": "2026-12-26T17:40:01.119455"
+    },
+    {
+      "english": "I’m excited for tonight.",
+      "french": "J’ai trop hâte pour ce soir.",
+      "transliteration": "J’ai trop hate pour ce soir.",
+      "category": "Emotions",
+      "generated_at": "2026-12-26T17:40:01.119472"
+    },
+    {
+      "english": "That made me laugh.",
+      "french": "Ça m’a bien fait rire.",
+      "transliteration": "Sa m’a bien fait rire.",
+      "category": "Emotions",
+      "generated_at": "2026-12-26T17:40:01.119473"
     }
   ],
-  "last_updated": "2026-12-26T14:08:23.617608"
+  "last_updated": "2026-12-26T17:40:01.119475"
 }
