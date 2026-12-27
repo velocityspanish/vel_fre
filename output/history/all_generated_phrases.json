@@ -32936,7 +32936,28 @@
       "transliteration": "Je prends la soupe, pas la salade.",
       "category": "Food",
       "generated_at": "2026-12-26T22:48:38.935567"
+    },
+    {
+      "english": "Hi, ready to chat in French?",
+      "french": "Salut, on parle français maintenant ?",
+      "transliteration": "Salut, on parle frahn-say main-tenan?",
+      "category": "Introductions",
+      "generated_at": "2026-12-27T14:29:49.941083"
+    },
+    {
+      "english": "Hey, how’s your French practice going?",
+      "french": "Salut, ta pratique du français avance ?",
+      "transliteration": "Salut, ta prak-teek du frahn-say avan-ce?",
+      "category": "Introductions",
+      "generated_at": "2026-12-27T14:29:49.941097"
+    },
+    {
+      "english": "Hi there, are you free for a lesson?",
+      "french": "Bonjour, tu as deux minutes pour moi ?",
+      "transliteration": "Bon-zhoor, tu a deux mi-noot pour mwah?",
+      "category": "Introductions",
+      "generated_at": "2026-12-27T14:29:49.941099"
     }
   ],
-  "last_updated": "2026-12-26T22:48:38.935568"
+  "last_updated": "2026-12-27T14:29:49.941101"
 }
