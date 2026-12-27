@@ -32978,7 +32978,28 @@
       "transliteration": "Je re-marq menm le ptit vik-toèr",
       "category": "Happiness",
       "generated_at": "2026-12-27T18:02:57.299600"
+    },
+    {
+      "english": "Is your dad home right now?",
+      "french": "Ton père est à la maison, là, ?",
+      "transliteration": "Ton père ét à la maison, là?",
+      "category": "Family",
+      "generated_at": "2026-12-27T22:53:54.617568"
+    },
+    {
+      "english": "Hey, how's your mom feeling today?",
+      "french": "Alors, ta maman, elle se sent comment ?",
+      "transliteration": "Alò, ta maman, elle se sent comment?",
+      "category": "Family",
+      "generated_at": "2026-12-27T22:53:54.617583"
+    },
+    {
+      "english": "I talked to your sister earlier.",
+      "french": "J'ai parlé à ta sœur tout à l'heure.",
+      "transliteration": "Z'ai parlé à ta seur tout à l'heure.",
+      "category": "Family",
+      "generated_at": "2026-12-27T22:53:54.617584"
     }
   ],
-  "last_updated": "2026-12-27T18:02:57.299602"
+  "last_updated": "2026-12-27T22:53:54.617586"
 }
