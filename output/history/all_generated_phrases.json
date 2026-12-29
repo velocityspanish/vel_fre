@@ -33062,7 +33062,28 @@
       "transliteration": "Je cherche la gar, s’il vous plaît.",
       "category": "Travel",
       "generated_at": "2026-12-29T02:26:01.156665"
+    },
+    {
+      "english": "Call me tomorrow at ten.",
+      "french": "Appelez-moi demain à dix heures.",
+      "transliteration": "Ap-pel-lez-moi de-main à dix heu-res.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T15:51:24.778871"
+    },
+    {
+      "english": "Text me at five, please.",
+      "french": "Envoie-moi un message à cinq heures, stp.",
+      "transliteration": "An-voie-moi un mes-sage à cinq heu-res, s-te-pe.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T15:51:24.778884"
+    },
+    {
+      "english": "Let’s leave at seven sharp.",
+      "french": "On part à sept heures, pile.",
+      "transliteration": "On part à sept heu-res, pi-le.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T15:51:24.778886"
     }
   ],
-  "last_updated": "2026-12-29T02:26:01.156667"
+  "last_updated": "2026-12-29T15:51:24.778887"
 }
