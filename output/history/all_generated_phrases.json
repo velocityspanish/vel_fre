@@ -33083,7 +33083,28 @@
       "transliteration": "On part à sept heu-res, pi-le.",
       "category": "Numbers",
       "generated_at": "2026-12-29T15:51:24.778886"
+    },
+    {
+      "english": "Take a breath, and start fresh.",
+      "french": "Respire un coup, et repars à neuf.",
+      "transliteration": "Re-spir un kou, e re-pars a neuf.",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:55:52.715299"
+    },
+    {
+      "english": "Stay kind, even when you’re stressed.",
+      "french": "Reste gentil, même quand t’es stressé.",
+      "transliteration": "Res-te jen-til, em-me quan tes stres-sé.",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:55:52.715317"
+    },
+    {
+      "english": "Pause before you react, please.",
+      "french": "Fais une pause avant de répondre.",
+      "transliteration": "Féz un pouz avans de re-pondre.",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T19:55:52.715319"
     }
   ],
-  "last_updated": "2026-12-29T15:51:24.778887"
+  "last_updated": "2026-12-29T19:55:52.715321"
 }
