@@ -33041,7 +33041,28 @@
       "transliteration": "Ton me-sa-j rend ma jour-née plû dou-se.",
       "category": "Friendship",
       "generated_at": "2026-12-28T22:24:04.280559"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "french": "Où je peux acheter une carte SIM ?",
+      "transliteration": "Où je peus acheter une kart SIM?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T02:26:01.156646"
+    },
+    {
+      "english": "Is there a cafe nearby, please?",
+      "french": "Tu connais un café près d’ici ?",
+      "transliteration": "Tu konnais un café près d’ici?",
+      "category": "Travel",
+      "generated_at": "2026-12-29T02:26:01.156664"
+    },
+    {
+      "english": "I’m looking for the train station.",
+      "french": "Je cherche la gare, s’il vous plaît.",
+      "transliteration": "Je cherche la gar, s’il vous plaît.",
+      "category": "Travel",
+      "generated_at": "2026-12-29T02:26:01.156665"
     }
   ],
-  "last_updated": "2026-12-28T22:24:04.280561"
+  "last_updated": "2026-12-29T02:26:01.156667"
 }
