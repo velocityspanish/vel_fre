@@ -33125,7 +33125,28 @@
       "transliteration": "Je me calme, étape par étape",
       "category": "Inner Peace",
       "generated_at": "2026-12-30T00:40:25.808777"
+    },
+    {
+      "english": "I’m scared, mais j’y vais.",
+      "french": "J’ai peur, mais j’y vais.",
+      "transliteration": "J’ai peur, meh jee vy-eh.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T15:03:00.726048"
+    },
+    {
+      "english": "Okay, j’embarque quand même.",
+      "french": "D’accord, j’y vais quand même.",
+      "transliteration": "Da-kor, jee vy ahn-kor meh.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T15:03:00.726065"
+    },
+    {
+      "english": "Je respire, puis je continue.",
+      "french": "Je respire, puis je continue.",
+      "transliteration": "Je rehs-peer, pwee jeh kuh-ohn-tee-no.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T15:03:00.726068"
     }
   ],
-  "last_updated": "2026-12-30T00:40:25.808779"
+  "last_updated": "2026-12-30T15:03:00.726070"
 }
