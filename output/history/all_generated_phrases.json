@@ -33146,7 +33146,28 @@
       "transliteration": "Je rehs-peer, pwee jeh kuh-ohn-tee-no.",
       "category": "Courage",
       "generated_at": "2026-12-30T15:03:00.726068"
+    },
+    {
+      "english": "Excuse me, how do I get there?",
+      "french": "Excusez-moi, vous allez comment pour y aller ?",
+      "transliteration": "Ek-sku-zay-mwah, voo al-lay koman pour-ee al-ay?",
+      "category": "Directions",
+      "generated_at": "2026-12-30T19:29:18.593420"
+    },
+    {
+      "english": "Sorry, where’s the station exactly?",
+      "french": "Désolé, c’est où la gare, exactement ?",
+      "transliteration": "Day-zoh-lay, say oo la gar, eg-zakt-man?",
+      "category": "Directions",
+      "generated_at": "2026-12-30T19:29:18.593431"
+    },
+    {
+      "english": "Go this way, it’s not far.",
+      "french": "Par ici, c’est pas loin.",
+      "transliteration": "Par ee-see, say pah lwan.",
+      "category": "Directions",
+      "generated_at": "2026-12-30T19:29:18.593433"
     }
   ],
-  "last_updated": "2026-12-30T15:03:00.726070"
+  "last_updated": "2026-12-30T19:29:18.593435"
 }
