@@ -33209,7 +33209,28 @@
       "transliteration": "Je choisis d’adoùcir mon cœur",
       "category": "Forgiveness",
       "generated_at": "2026-12-31T15:15:29.081815"
+    },
+    {
+      "english": "What time do we meet?",
+      "french": "On se retrouve à quelle heure ?",
+      "transliteration": "On se retrouve à quelle heure?",
+      "category": "Time",
+      "generated_at": "2026-12-31T19:49:16.932183"
+    },
+    {
+      "english": "We should leave soon, ok?",
+      "french": "On ferait mieux de partir bientôt, d’accord ?",
+      "transliteration": "On ferait mieux de partir bientôt, d’accord?",
+      "category": "Time",
+      "generated_at": "2026-12-31T19:49:16.932196"
+    },
+    {
+      "english": "It's almost midnight now.",
+      "french": "On est presque à minuit.",
+      "transliteration": "On est presque à minuit.",
+      "category": "Time",
+      "generated_at": "2026-12-31T19:49:16.932198"
     }
   ],
-  "last_updated": "2026-12-31T15:15:29.081817"
+  "last_updated": "2026-12-31T19:49:16.932200"
 }
