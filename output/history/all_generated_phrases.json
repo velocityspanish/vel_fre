@@ -33230,7 +33230,28 @@
       "transliteration": "On est presque à minuit.",
       "category": "Time",
       "generated_at": "2026-12-31T19:49:16.932198"
+    },
+    {
+      "english": "Let your breath land, softly.",
+      "french": "Laisse ton souffle se poser, doucement.",
+      "transliteration": "Laïs ton souffle se po-zé, dou-c'ment",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T00:38:11.590644"
+    },
+    {
+      "english": "Exhale slowly, like you mean it.",
+      "french": "Expire lentement, vraiment.",
+      "transliteration": "Ekspi-r lent'man, vraimant",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T00:38:11.590662"
+    },
+    {
+      "english": "Feel your shoulders, then relax them.",
+      "french": "Sens tes épaules, puis détends-les.",
+      "transliteration": "Sans tes e-pôl, pui dé-tan-lé",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T00:38:11.590664"
     }
   ],
-  "last_updated": "2026-12-31T19:49:16.932200"
+  "last_updated": "2027-01-01T00:38:11.590666"
 }
