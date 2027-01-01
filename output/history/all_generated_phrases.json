@@ -33251,7 +33251,28 @@
       "transliteration": "Sans tes e-pôl, pui dé-tan-lé",
       "category": "Mindfulness",
       "generated_at": "2027-01-01T00:38:11.590664"
+    },
+    {
+      "english": "I check my phone, just for a minute.",
+      "french": "Je regarde mon téléphone, juste une minute.",
+      "transliteration": "Je regar-de mon télé-fone, juts-te une mi-nit.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T15:48:02.835795"
+    },
+    {
+      "english": "I drink some water before anything else.",
+      "french": "Je bois un verre d’eau, d’abord.",
+      "transliteration": "Je bois un verrre d’eau, d’abor.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T15:48:02.835808"
+    },
+    {
+      "english": "I take a quick breath of fresh air.",
+      "french": "Je respire un peu d’air frais.",
+      "transliteration": "Je res-pire un peu d’air frais.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T15:48:02.835810"
     }
   ],
-  "last_updated": "2027-01-01T00:38:11.590666"
+  "last_updated": "2027-01-01T15:48:02.835812"
 }
